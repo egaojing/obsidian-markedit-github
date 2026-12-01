@@ -360,7 +360,6 @@ body.me-normal-headings {
   border-radius: 3px;
   padding: 0.15em 0.32em;
   border: none;
-  -webkit-box-decoration-break: clone;
 }
 
 /* Fenced blocks are a separate surface in MarkEdit: white with a hairline. */
@@ -394,21 +393,21 @@ body.me-normal-headings {
    rounded beginning/end on those bg divs. Since the block surface is now
    white (same as the page), those hairlines vanish — so re-draw a full
    rounded frame on the single line-decorated wrapper instead. */
-.markdown-source-view.mod-cm6 .HyperMD-codeblock-bg {
-  border-left: 1px solid var(--me-code-block-border) !important;
-  border-right: 1px solid var(--me-code-block-border) !important;
+.markdown-source-view.mod-cm6 div.HyperMD-codeblock-bg {
+  border-left: 1px solid var(--me-code-block-border);
+  border-right: 1px solid var(--me-code-block-border);
 }
 
-.markdown-source-view.mod-cm6 .HyperMD-codeblock-begin-bg {
-  border-top: 1px solid var(--me-code-block-border) !important;
-  border-top-left-radius: 6px !important;
-  border-top-right-radius: 6px !important;
+.markdown-source-view.mod-cm6 div.HyperMD-codeblock-begin-bg {
+  border-top: 1px solid var(--me-code-block-border);
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
 }
 
-.markdown-source-view.mod-cm6 .HyperMD-codeblock-end-bg {
-  border-bottom: 1px solid var(--me-code-block-border) !important;
-  border-bottom-left-radius: 6px !important;
-  border-bottom-right-radius: 6px !important;
+.markdown-source-view.mod-cm6 div.HyperMD-codeblock-end-bg {
+  border-bottom: 1px solid var(--me-code-block-border);
+  border-bottom-left-radius: 6px;
+  border-bottom-right-radius: 6px;
 }
 
 .markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock {
@@ -558,7 +557,7 @@ input[type="checkbox"].task-list-item-checkbox:checked {
 .cm-s-obsidian .cm-link,
 .cm-s-obsidian .cm-url {
   color: var(--link-color);
-  text-decoration-line: underline;
+  text-decoration: underline;
   text-underline-offset: 2px;
 }
 
